@@ -65,6 +65,6 @@
     "@plinthway/profiles": "workspace:*",
     "@plinthway/sessions": "workspace:*",
     "@plinthway/shared": "workspace:*",
-    "@types/react": "19.3.0"
+    "@types/react": "19.3.3"
   }
 }
